@@ -4,7 +4,7 @@ Welcome to the egg wiki!
 
 - [egg-alinode](http://t.cn/RJq38Et)
 - [egg-oss](http://t.cn/RJq1oKj)
-- [eggjs npm](https://t.co/9G4BcaXtDu)
+- [eggjs npm passwd](http://t.cn/RJq1Y66)
 
 > Please contact @fengmk2 to get the access of the secrets.
 
