@@ -7,3 +7,9 @@ Welcome to the egg wiki!
 - [eggjs npm](https://t.co/9G4BcaXtDu)
 
 > Please contact @fengmk2 to get the access of the secrets.
+
+## Our twitters
+
+- @fengmk2
+- @popomore
+
