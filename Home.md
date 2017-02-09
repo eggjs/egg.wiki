@@ -16,3 +16,4 @@ Welcome to the egg wiki!
 - @shawn0102
 - @kangpangpang
 - @jtyjty99999
+- @hi_caicai
