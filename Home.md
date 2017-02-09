@@ -18,3 +18,4 @@ Welcome to the egg wiki!
 - @jtyjty99999
 - @hi_caicai
 - @atian25
+- @hacke2cn
