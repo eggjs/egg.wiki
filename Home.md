@@ -2,7 +2,7 @@ Welcome to the egg wiki!
 
 ## secure env for travis ci
 
-- [egg-alinode](http://t.cn/RJq1eB4)
+- [egg-alinode](http://t.cn/RJqgLbC)
 - [egg-oss](http://t.cn/RJqghXo)
 - [eggjs npm passwd](http://t.cn/RJqdDlS)
 
