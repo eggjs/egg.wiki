@@ -12,4 +12,5 @@ Welcome to the egg wiki!
 
 - @fengmk2
 - @popomore
+- @deadhorse_busi
 
