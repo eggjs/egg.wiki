@@ -6,6 +6,7 @@ Welcome to the egg wiki!
 - [egg-oss](http://t.cn/RJ5iYAh)
 - [eggjs npm passwd](http://t.cn/RJqdDlS)
 - [egg-passport-example keys](https://t.co/pSYO4CNf8j)
+- [egg-passport unittest env](http://t.cn/RJ82H3I)
 
 > Please contact @fengmk2 to get the access of the secrets.
 
