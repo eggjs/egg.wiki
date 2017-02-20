@@ -7,6 +7,7 @@ Welcome to the egg wiki!
 - [eggjs npm passwd](http://t.cn/RJqdDlS)
 - [egg-passport-example keys](https://t.co/pSYO4CNf8j)
 - [egg-passport unittest env](http://t.cn/RJ82H3I)
+- [egg-passport-github and bitbucket env](http://t.cn/RJd4S61)
 
 > Please contact @fengmk2 to get the access of the secrets.
 
