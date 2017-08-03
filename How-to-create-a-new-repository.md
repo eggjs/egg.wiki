@@ -20,7 +20,7 @@
 ![image](https://user-images.githubusercontent.com/227713/28903297-b8cbec56-7836-11e7-90e4-ca8a17d98dea.png)
 
 ### Settings - Branch
-- Protect `master` branch
+- protect `master` branch
   - `Require pull request reviews before merging`
   - `Require status checks to pass before merging` with `continuous-integration/travis-ci`
 - ![image](https://user-images.githubusercontent.com/227713/28903322-d2a071a6-7836-11e7-817a-75b1b946a6a1.png)
@@ -42,7 +42,7 @@ $ git commit -m 'feat: init project'
 $ git push
 ```
 
-Then edit your first implementation at new branch
+Then enjoy your first implementation at new branch
 
 ```bash
 $ git checkout -b first
