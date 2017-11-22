@@ -24,5 +24,5 @@ Welcome to the egg wiki!
 - @kangpangpang
 - @jtyjty99999
 - @hi_caicai
-- @atian25
+- [@atian25](https://twitter.com/atian25)
 - @hacke2cn
