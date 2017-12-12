@@ -2,7 +2,9 @@
 
 ## Alibaba
 
-Alibaba start using Node.js far from 2011, and now we got 500+ Node.js devs, over 1000+ Node.js applications.
+Alibaba start using Node.js far from 2011.
+
+Now(2017) we got 500+ Node.js devs, over 1000+ Node.js applications.
 
 Egg.js is distilled from internal frameworks at 2016.
 
