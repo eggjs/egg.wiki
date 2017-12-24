@@ -29,7 +29,7 @@ class HomeController extends Controller {
 
 ## Error Stack
 
-- 1.x is missing `service/test.js` stack
+- 1.x is missing `controller/home.js` stack
 - 1.x had many boring co `next/onFulfilled` stack
 - 2.x is more straightforward
 
