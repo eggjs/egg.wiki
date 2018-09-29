@@ -26,3 +26,10 @@ Welcome to the egg wiki!
 - @hi_caicai
 - [@atian25](https://twitter.com/atian25)
 - @hacke2cn
+
+## Our public keys
+
+```bash
+# @fengmk2
+gpg --keyserver ipv4.pool.sks-keyservers.net --recv-keys 7EF580D9DA91A20FCBCDAA96DADAF90BE267A2A8
+```
