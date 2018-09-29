@@ -29,6 +29,8 @@ Welcome to the egg wiki!
 
 ## Our public keys
 
+> How to gpg, please see http://www.ruanyifeng.com/blog/2013/07/gpg.html
+
 ```bash
 # @fengmk2
 gpg --keyserver ipv4.pool.sks-keyservers.net --recv-keys 7EF580D9DA91A20FCBCDAA96DADAF90BE267A2A8
