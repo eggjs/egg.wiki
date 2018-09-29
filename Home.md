@@ -17,15 +17,15 @@ Welcome to the egg wiki!
 
 ## Our twitters
 
-- @fengmk2
-- @popomore
-- @deadhorse_busi
-- @shawn0102
-- @kangpangpang
-- @jtyjty99999
-- @hi_caicai
+- [@fengmk2](https://twitter.com/fengmk2)
+- [@popomore](https://twitter.com/popomore)
+- [@deadhorse_busi](https://twitter.com/deadhorse_busi)
+- [@shawn0102](https://twitter.com/shawn0102)
+- [@kangpangpang](https://twitter.com/kangpangpang)
+- [@jtyjty99999](https://twitter.com/jtyjty99999)
+- [@hi_caicai](https://twitter.com/hi_caicai)
 - [@atian25](https://twitter.com/atian25)
-- @hacke2cn
+- [@hacke2cn](https://twitter.com/hacke2cn)
 
 ## Our public keys
 
