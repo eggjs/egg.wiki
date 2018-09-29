@@ -33,7 +33,7 @@ Welcome to the egg wiki!
 
 ```bash
 # @fengmk2
-gpg --keyserver ipv4.pool.sks-keyservers.net --recv-keys 7EF580D9DA91A20FCBCDAA96DADAF90BE267A2A8
+gpg --keyserver ipv4.pool.sks-keyservers.net --recv-keys DADAF90BE267A2A8
 # or import from my web site
 # curl https://fengmk2.com/fengmk2.gpg.txt | gpg --import
 ```
