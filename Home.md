@@ -4,17 +4,6 @@ Welcome to the egg wiki!
 
 - [nuxt-egg](https://github.com/liyanlong/nuxt-egg): Nuxt.js + Egg FrameWork http://nuxt-egg.liylblog.com/
 
-## secure env for travis ci
-
-- [egg-alinode](http://t.cn/RJqgLbC)
-- [egg-oss](http://t.cn/RJ5iYAh)
-- [eggjs npm passwd](http://t.cn/RJqdDlS)
-- [egg-passport-example keys](https://t.co/pSYO4CNf8j)
-- [egg-passport unittest env](http://t.cn/RJ82H3I)
-- [egg-passport-github and bitbucket env](http://t.cn/RJd4S61)
-
-> Please contact @fengmk2 to get the access of the secrets.
-
 ## Our twitters
 
 - [@fengmk2](https://twitter.com/fengmk2)
@@ -34,8 +23,6 @@ Welcome to the egg wiki!
 ```bash
 # @fengmk2
 gpg --keyserver ipv4.pool.sks-keyservers.net --recv-keys 7EF580D9DA91A20FCBCDAA96DADAF90BE267A2A8
-# or import from my web site
-# curl https://fengmk2.com/fengmk2.gpg.txt | gpg --import
 
 # @atian25
 gpg --keyserver ipv4.pool.sks-keyservers.net --recv-keys 3E15850ED3157B3D9A942ED58950645EA31AC002
