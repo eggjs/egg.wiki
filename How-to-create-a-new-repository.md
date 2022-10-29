@@ -5,11 +5,11 @@
 
 ## Config stuff
 
-### Enable travis-ci
-- visit https://travis-ci.org/profile/eggjs
-- click `Sync account`
-- find and enable your project
-- ![image](https://user-images.githubusercontent.com/227713/28903433-69f032ee-7837-11e7-9d2a-77fc7c9d0ee3.png)
+### Enable GitHub Action
+
+```bash
+npm i -D egg-ci
+```
 
 ### Settings - Options
 - invert select `Wikis`
