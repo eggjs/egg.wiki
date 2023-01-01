@@ -2,7 +2,7 @@ Welcome to the egg wiki!
 
 ## Known Frameworks
 
-- [nuxt-egg](https://github.com/liyanlong/nuxt-egg): Nuxt.js + Egg FrameWork http://nuxt-egg.liylblog.com/
+- [nuxt-egg](https://github.com/liyanlong/nuxt-egg): Nuxt.js + Egg FrameWork
 
 ## Our twitters
 
